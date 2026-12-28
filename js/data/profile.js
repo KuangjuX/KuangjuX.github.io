@@ -4,7 +4,7 @@ const portfolioData = {
             name: "Chengxiang Qi (齐呈祥)",
             title: "ML Systems Engineer, WeLM",
             avatar: "assets/images/avatar-2.jpg",
-            description: `I am a Machine Learning Systems Engineer on the WeLM team at Weixin Group (WXG), focusing on efficient LLM training and inference. My current work is on sparse attention for long-context training.<br><br>Previously at Microsoft Research Asia, I worked on FractalTensor and TileFusion. I am a co-first author of the FractalTensor paper at SOSP 2024.<br><br>I also build open-source systems tools and write about GPU programming and performance.`,
+            description: `I am a Machine Learning Systems Engineer on the WeLM team at Weixin Group (WXG), focusing on efficient LLM training and inference. My current work focuses on sparse attention for long-context training and sparse KV-cache offloading for inference.<br><br>Previously at Microsoft Research Asia, I worked on FractalTensor and TileFusion. I am a co-first author of the FractalTensor paper at SOSP 2024.<br><br>I also build open-source systems tools and write about GPU programming and performance.`,
             email: "kuangjux@outlook.com",
             github: "https://github.com/kuangjux",
             linkedin: "https://www.linkedin.com/in/kuangjux/",
@@ -37,10 +37,21 @@ const portfolioData = {
                 company: "Weixin Group (WXG) / WeLM",
                 date: "July 2026 - Present",
                 description: `
-                <strong>Sparse attention for LLM training:</strong> Developing and optimizing sparse attention
-                computation for long-context training of next-generation large language models, with a focus on
-                kernel library development, numerical validation, and performance evaluation in preparation for
-                integration into the training system.
+                <ul>
+                    <li>
+                        <strong>Sparse attention for LLM training:</strong> Developing and optimizing sparse attention
+                        computation for long-context training of next-generation large language models, with a focus on
+                        kernel library development, numerical validation, and performance evaluation in preparation for
+                        integration into the training system.
+                    </li>
+                    <li>
+                        <strong>Sparse KV-Cache offloading &amp; long-context serving (TandemKV):</strong> Deployed the M4 serving service
+                        in our in-house inference framework and collaborated on <a href="https://github.com/ShaoxunZeng/TandemKV" target="_blank">TandemKV</a>,
+                        a cooperative CPU–GPU sparse KV-cache offloading runtime; outperformed MFlashKV on Hopper H20 with physical NVMe SSDs,
+                        reducing end-to-end per-layer latency by up to 9.8% (local PCIe) and 21.5–33.8% (remote RoCEv2) while cutting exposed overhead
+                        to 2.4–3.4 μs/layer.
+                    </li>
+                </ul>
                 `
             },
             {
@@ -195,6 +206,23 @@ const portfolioData = {
         ],
 
         publications: [
+            {
+                title: "Rethinking GPU-Initiated I/O for Low-Latency Sparse KV-Cache Offloading",
+                authors: [
+                    "Shaoxun Zeng",
+                    "Yang Yu",
+                    "Chengxiang Qi",
+                    "Xinyu Gao",
+                    "Shaohong Fu"
+                ],
+                authorBold: "Chengxiang Qi",
+                venue: "WeChat AI Technical Report · 2026",
+                image: "assets/images/publications/tandemkv-overview.png",
+                links: {
+                    pdf: "https://github.com/ShaoxunZeng/TandemKV/blob/main/paper/TandemKV.pdf",
+                    code: "https://github.com/ShaoxunZeng/TandemKV"
+                }
+            },
             {
                 title: `Uncovering Nested Data Parallelism and Data Reuse in DNN Computation 
                     with FractalTensor`,
@@ -355,7 +383,7 @@ const portfolioData = {
             cvButton: "Download My CV",
             footer: {
                 rights: "&copy; 2026 Chengxiang Qi. All rights reserved.",
-                updated: "Last updated: September 2026"
+                updated: "Last updated: December 2026"
             }
         }
     },
@@ -365,7 +393,7 @@ const portfolioData = {
             name: "齐呈祥 (Chengxiang Qi)",
             title: "机器学习系统工程师，WeLM",
             avatar: "assets/images/avatar-2.jpg",
-            description: `我是齐呈祥，微信事业群 WeLM 团队的机器学习系统工程师，关注大语言模型训练与推理效率，近期主要开展长上下文稀疏 Attention 的实现与优化。<br><br>此前在微软亚洲研究院参与 FractalTensor 与 TileFusion 的研究和开发，是 FractalTensor SOSP 2024 论文的共同第一作者。<br><br>我也开发开源系统工具，并分享 GPU 编程与性能分析笔记。`,
+            description: `我是齐呈祥，微信事业群 WeLM 团队的机器学习系统工程师，关注大语言模型训练与推理效率，近期主要开展长上下文稀疏 Attention 训练优化与稀疏 KV-Cache 卸载推理相关工作。<br><br>此前在微软亚洲研究院参与 FractalTensor 与 TileFusion 的研究和开发，是 FractalTensor SOSP 2024 论文的共同第一作者。<br><br>我也开发开源系统工具，并分享 GPU 编程与性能分析笔记。`,
             email: "kuangjux@outlook.com",
             github: "https://github.com/kuangjux",
             linkedin: "https://www.linkedin.com/in/kuangjux/",
@@ -398,7 +426,14 @@ const portfolioData = {
                 company: "微信事业群 · WeLM",
                 date: "2026年7月 - 至今",
                 description: `
-                <strong>稀疏 Attention 训练优化：</strong>面向下一代大语言模型的长上下文训练，参与稀疏 Attention 计算模块的研发与性能优化，推进算子库建设、数值验证与性能评测，为后续训练系统集成提供支持。
+                <ul>
+                    <li>
+                        <strong>稀疏 Attention 训练优化：</strong>面向下一代大语言模型的长上下文训练，参与稀疏 Attention 计算模块的研发与性能优化，推进算子库建设、数值验证与性能评测，为后续训练系统集成提供支持。
+                    </li>
+                    <li>
+                        <strong>稀疏 KV-Cache 卸载与长上下文推理（TandemKV）：</strong>在自研推理框架中完成 M4 推理服务部署，并协作研发 CPU–GPU 协同的稀疏 KV-Cache 卸载运行时 <a href="https://github.com/ShaoxunZeng/TandemKV" target="_blank">TandemKV</a>；在 Hopper H20 与物理 NVMe SSD 上性能优于 MFlashKV，每层端到端延迟最高降低 9.8%（本地 PCIe）与 21.5–33.8%（远端 RoCEv2），计算掩盖后的暴露开销降至 2.4–3.4 μs/层。
+                    </li>
+                </ul>
                 `
             },
             {
@@ -531,6 +566,23 @@ const portfolioData = {
         ],
 
         publications: [
+            {
+                title: "Rethinking GPU-Initiated I/O for Low-Latency Sparse KV-Cache Offloading",
+                authors: [
+                    "Shaoxun Zeng",
+                    "Yang Yu",
+                    "Chengxiang Qi",
+                    "Xinyu Gao",
+                    "Shaohong Fu"
+                ],
+                authorBold: "Chengxiang Qi",
+                venue: "WeChat AI 技术报告 · 2026",
+                image: "assets/images/publications/tandemkv-overview.png",
+                links: {
+                    pdf: "https://github.com/ShaoxunZeng/TandemKV/blob/main/paper/TandemKV.pdf",
+                    code: "https://github.com/ShaoxunZeng/TandemKV"
+                }
+            },
             {
                 title: `Uncovering Nested Data Parallelism and Data Reuse in DNN Computation 
                     with FractalTensor`,
@@ -689,7 +741,7 @@ const portfolioData = {
             cvButton: "下载简历",
             footer: {
                 rights: "&copy; 2026 齐呈祥. 保留所有权利。",
-                updated: "最后更新：2026年9月"
+                updated: "最后更新：2026年12月"
             }
         }
     }

@@ -95,7 +95,7 @@ for (const lang of ['en', 'zh']) {
     <nav class="section-nav" aria-label="${zh ? '本页目录' : 'On this page'}">${[['selected-work', h.selected], ['experience', h.experience], ['publications', h.publications], ['writing', h.writing], ['education', h.education]].map(([id, text]) => link(`#${id}`, text)).join('')}</nav>
     ${section('selected-work', h.selected, selected)}
     ${section('experience', h.experience, experience)}
-    ${section('publications', h.publications, p.publications.slice(0, 2).map(publication).join('') + `<details class="archive"><summary>${esc(h.earlierResearch)}</summary><div class="archive-content">${p.publications.slice(2).map(publication).join('')}</div></details>`)}
+    ${section('publications', h.publications, p.publications.slice(0, -1).map(publication).join('') + `<details class="archive"><summary>${esc(h.earlierResearch)}</summary><div class="archive-content">${p.publications.slice(-1).map(publication).join('')}</div></details>`)}
     ${section('writing', h.writing, articles + `<p class="writing-more">${link('writings.html', `${h.allWriting} →`)}</p><aside class="notes-callout"><h3>${link('https://notes.kuangjux.top/', `${h.notesTitle} ↗`)}</h3><p>${esc(h.notesText)}</p><p class="small-note">${esc(h.writingsText)}</p></aside>`)}
     ${section('tools', h.tools, projectRow(p.funProjects.find(project => project.name === 'ncu-cli')) + extra)}
     ${section('education', h.education, education + awards)}

@@ -67,6 +67,7 @@
 #dated-line([腾讯 · 微信事业群（WXG）], [2026年7月 - 至今], weight: "bold")
 #dated-line([WeLM 团队 · 机器学习系统工程师], [北京])
 - *稀疏 Attention 训练优化：*面向下一代大语言模型的长上下文训练，参与稀疏 Attention 计算模块的研发与性能优化，推进算子库建设、数值验证与性能评测，为后续训练系统集成提供支持。
+- *稀疏 KV-Cache 卸载与长上下文推理（TandemKV）：*在自研推理框架中完成 M4 推理服务部署，并协作研发 CPU–GPU 协同的稀疏 KV-Cache 卸载运行时 #link("https://github.com/ShaoxunZeng/TandemKV")[TandemKV]#githublink("https://github.com/ShaoxunZeng/TandemKV")；在 Hopper H20 与物理 NVMe SSD 上性能优于 MFlashKV，每层端到端延迟最高降低 9.8%（本地 PCIe）与 21.5–33.8%（远端 RoCEv2），计算掩盖后的暴露开销降至 2.4–3.4 μs/层。
 
 #v(0.16em)
 #dated-line([腾讯 · 微信事业群（WXG）], [2025年6月 - 2026年6月], weight: "bold")
@@ -91,6 +92,7 @@
 
 #section[论文发表]
 
+- Shaoxun Zeng, Yang Yu, *Chengxiang Qi*, Xinyu Gao, Shaohong Fu. Rethinking GPU-Initiated I/O for Low-Latency Sparse KV-Cache Offloading. WeChat AI Technical Report（2026，#link("https://github.com/ShaoxunZeng/TandemKV/blob/main/paper/TandemKV.pdf")[PDF]）#githublink("https://github.com/ShaoxunZeng/TandemKV")
 - Siran Liu\*, *Chengxiang Qi*\*, Ying Cao, Chao Yang, Weifang Hu, Xuanhua Shi, Fan Yang, Mao Yang. Uncovering Nested Data Parallelism and Data Reuse in DNN Computation with FractalTensor. ACM Symposium on Operating Systems Principles（SOSP 2024，\*共同第一作者）
 
 

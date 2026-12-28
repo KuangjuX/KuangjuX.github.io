@@ -1,9 +1,9 @@
 // Editorial content for the static homepages. Shared records live in profile.js.
 const homeData = {
-    updated: '2026-10-09',
+    updated: '2026-12-28',
     en: {
         name: 'Chengxiang Qi', otherName: '齐呈祥',
-        description: 'Chengxiang Qi is a machine learning systems engineer at WeLM, working on efficient LLM training, sparse attention, and GPU kernels.',
+        description: 'Chengxiang Qi is a machine learning systems engineer at WeLM, working on efficient LLM training, sparse attention, KV-cache offloading, and GPU kernels.',
         selected: 'Selected work', experience: 'Experience', publications: 'Publications & manuscripts',
         writing: 'Selected writing', tools: 'Open-source tools', education: 'Education',
         more: 'Earlier projects & side projects', background: 'Awards & talks', personal: 'Beyond work',
@@ -12,7 +12,7 @@ const homeData = {
         writingsText: 'Technical articles and personal essays live here. Reading notes and ongoing study live on Notes.',
         details: 'More about this role', earlierResearch: 'Earlier research · undergraduate thesis',
         code: 'Code', paper: 'Paper', article: 'Article', slides: 'Slides',
-        resume: 'CV', resumeDate: 'Updated September 2026',
+        resume: 'CV', resumeDate: 'Updated December 2026',
         runningText: 'Away from the keyboard, I run and write. Here are my running log and personal essays.',
         runningLink: 'Running log', essaysLink: 'Personal essays',
         highlights: [
@@ -41,7 +41,7 @@ const homeData = {
     },
     zh: {
         name: '齐呈祥', otherName: 'Chengxiang Qi',
-        description: '齐呈祥，微信事业群 WeLM 团队机器学习系统工程师，关注大语言模型训练效率、稀疏 Attention 与 GPU Kernel 优化。',
+        description: '齐呈祥，微信事业群 WeLM 团队机器学习系统工程师，关注大语言模型训练效率、稀疏 Attention、KV-Cache 卸载与 GPU Kernel 优化。',
         selected: '精选工作', experience: '工作经历', publications: '论文与研究手稿',
         writing: '精选文章', tools: '开源工具', education: '教育经历',
         more: '早期项目与其他作品', background: '获奖与演讲', personal: '工作之外',
@@ -50,7 +50,7 @@ const homeData = {
         writingsText: '技术文章与个人随笔收录在 Writings；阅读笔记与持续整理的知识收录在 Notes。',
         details: '展开这段经历', earlierResearch: '早期研究 · 本科毕业论文',
         code: '代码', paper: '论文', article: '文章', slides: '幻灯片',
-        resume: '简历', resumeDate: '更新于 2026 年 9 月',
+        resume: '简历', resumeDate: '更新于 2026 年 12 月',
         runningText: '工作之外，我喜欢跑步和写作。这里也记录着我的跑步经历与个人随笔。',
         runningLink: '跑步记录', essaysLink: '个人随笔',
         highlights: [

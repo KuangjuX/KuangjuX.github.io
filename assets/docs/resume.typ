@@ -67,6 +67,7 @@
 #dated-line([Weixin Group (WXG), Tencent.], [Jul 2026 -- Present], weight: "bold")
 #dated-line([WeLM Team], [Beijing])
 - *Sparse attention for LLM training:* Developing and optimizing sparse attention computation for long-context training of next-generation large language models, with a focus on kernel library development, numerical validation, and performance evaluation in preparation for integration into the training system.
+- *Sparse KV-Cache offloading & long-context serving (TandemKV):* Deployed the M4 serving service in our in-house inference framework and collaborated on #link("https://github.com/ShaoxunZeng/TandemKV")[TandemKV]#githublink("https://github.com/ShaoxunZeng/TandemKV"), a cooperative CPU–GPU sparse KV-cache offloading runtime; outperformed MFlashKV on Hopper H20 with physical NVMe SSDs, reducing end-to-end per-layer latency by up to 9.8% (local PCIe) and 21.5–33.8% (remote RoCEv2) while cutting exposed overhead to 2.4–3.4 μs/layer.
 
 #v(0.16em)
 #dated-line([Weixin Group (WXG), Tencent.], [Jun 2025 -- Jun 2026], weight: "bold")
@@ -91,6 +92,7 @@
 
 #section[Publications]
 
+- Shaoxun Zeng, Yang Yu, *Chengxiang Qi*, Xinyu Gao, Shaohong Fu. Rethinking GPU-Initiated I/O for Low-Latency Sparse KV-Cache Offloading. WeChat AI Technical Report, 2026 (#link("https://github.com/ShaoxunZeng/TandemKV/blob/main/paper/TandemKV.pdf")[PDF]).#githublink("https://github.com/ShaoxunZeng/TandemKV")
 - Siran Liu\*, *Chengxiang Qi*\*, Ying Cao, Chao Yang, Weifang Hu, Xuanhua Shi, Fan Yang, Mao Yang. Uncovering Nested Data Parallelism and Data Reuse in DNN Computation with FractalTensor. In Proceedings of the 32nd ACM Symposium on Operating Systems Principles (SOSP 2024) (\* Equal Contribution)
 
 #pagebreak()
